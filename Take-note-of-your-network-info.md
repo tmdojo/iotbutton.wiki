@@ -1,0 +1,1 @@
+Take note of your network info
