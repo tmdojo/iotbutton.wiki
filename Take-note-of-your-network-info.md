@@ -15,4 +15,4 @@ Recommended service are:
 * Google Drive
 * LINE
 
-
+You can find other net services IFTTT can connect in [Channels page](https://ifttt.com/channels).
