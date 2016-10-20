@@ -4,8 +4,7 @@ Download and install CH340 driver following instructions [here](http://sparks.go
 
 [Download for Windows](http://sparks.gogo.co.nz/assets/_site_/downloads/CH340_WINDOWS.zip)
 
-
-
+[Info about CH340G.](http://www.wch.cn/product/CH340.html)
 
 
 
