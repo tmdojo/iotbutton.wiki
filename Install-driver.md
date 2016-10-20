@@ -2,7 +2,7 @@ We will use [CH340G RS232 to TTL module](https://www.aliexpress.com/item/10PCS-L
 
 Download and install CH340 driver following instructions [here](http://sparks.gogo.co.nz/ch340.html).
 
-[Windows](http://sparks.gogo.co.nz/assets/_site_/downloads/CH340_WINDOWS.zip)
+[Download for Windows](http://sparks.gogo.co.nz/assets/_site_/downloads/CH340_WINDOWS.zip)
 
 
 
