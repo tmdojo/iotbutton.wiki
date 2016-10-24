@@ -1,5 +1,7 @@
 # Welcome to the iotbutton wiki!
 
+[[https://github.com/tmdojo/iotbutton/blob/master/images/IMG_1644.JPG|alt=iotbutton]]
+
 This is the instructions for IoT Button Workshop.
 
 ## Preparation before the workshop
