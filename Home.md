@@ -4,10 +4,10 @@ This is the instructions for IoT Button Workshop.
 
 ## Preparation before the workshop
 
-1. [Install driver](Install-driver)
-1. [Install Arduino IDE and ESP8266 Board Package](Install-Arduino-IDE)
-1. [Create IFTTT account](Create-IFTTT-account)
 1. [Take note of your network info](Take-note-of-your-network-info)
+1. [Create IFTTT account](Create-IFTTT-account)
+1. [Install Arduino IDE and ESP8266 Board Package](Install-Arduino-IDE)
+1. [Install driver](Install-driver)
 
 ## On Workshop day
 
