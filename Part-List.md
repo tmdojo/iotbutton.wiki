@@ -8,8 +8,8 @@ Hardware used in the workshop:
 * LED x 1
 * USB-TTL adapter x 1
 * 470 uF capacitor x 1
-* 10k Ohm register x 5
-* 100 Ohm register x 1
+* 10k Ohm register (Brown/Black/Orange/Gold) x 5
+* 100 Ohm register (Brown/Black/Brown/Gold) x 1
 * Male-Male Jumper wires x 8
 * Male-Female Jumper wires x 5
 * Half-size Breadboard x 1
