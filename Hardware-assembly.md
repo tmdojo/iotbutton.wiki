@@ -2,7 +2,8 @@ Hardware assembly
 
 # How to use a breadboard
 
-![breadboard](https://cdn.tutsplus.com/mac/uploads/2013/10/horizontal-rows.png)
+[[https://github.com/tmdojo/iotbutton/blob/master/images/horizontal-rows.png|alt=breadboard]]
+
 https://computers.tutsplus.com/tutorials/how-to-use-a-breadboard-and-build-a-led-circuit--mac-54746
 
 # IoT button assembly
