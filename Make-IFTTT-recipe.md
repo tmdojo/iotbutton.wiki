@@ -6,7 +6,7 @@ Make IFTTT recipe
 1. Click "THIS"
 1. Search and choose "Maker" channel
 1. Choose "Receive a web request" as trigger
-1. Type "button_pressed" as Event Name
+1. _**Type "button_pressed" as Event Name**_
 1. "Create Trigger"
 1. Click "THAT"
 1. As for Action Channel, search and choose "Gmail", "email", "Twitter", "Facebook"...
