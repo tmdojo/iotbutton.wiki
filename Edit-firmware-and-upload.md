@@ -22,22 +22,22 @@ Workshop location WiFi password
 
 ## Arduino IDE Tools settings
 
-Board: "Generic ESP8266 Module"
-Flash Mode: "QIO"
-Flash Frequency: "40MHz"
-CPU Frequency: "80MHz"
-Flash Size: "4M (3M SPIFFS)"
-Debug port: "Disabled"
-Debug Level: "None"
-Reset Method: "ck"
-Upload Speed: "115200"
-Port: 
+* Board: "Generic ESP8266 Module"
+* Flash Mode: "QIO"
+* Flash Frequency: "40MHz"
+* CPU Frequency: "80MHz"
+* Flash Size: "4M (3M SPIFFS)"
+* Debug port: "Disabled"
+* Debug Level: "None"
+* Reset Method: "ck"
+* Upload Speed: "115200"
+* Port: 
 
 ## Enter ESP8266 programming mode
 
-Press GPIO0 button (keep pressing)
-Press and release Reset button
-Release GPIO0 button
+1. Press GPIO0 button (keep pressing)
+1. Press and release Reset button
+1. Release GPIO0 button
 
 ## Upload
 
