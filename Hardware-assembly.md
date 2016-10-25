@@ -8,6 +8,8 @@ https://computers.tutsplus.com/tutorials/how-to-use-a-breadboard-and-build-a-led
 
 # IoT button assembly
 
+_Note that USB-TTL logi level is set to 3.3v by jumper._
+
 [[https://github.com/tmdojo/iotbutton/blob/master/images/IMG_1644.JPG|alt=iotbutton]]
 
 [[https://github.com/tmdojo/iotbutton/blob/master/images/IMG_1645.JPG|alt=iotbutton2]]
