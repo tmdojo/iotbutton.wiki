@@ -31,7 +31,7 @@ Workshop location WiFi password
 * Debug Level: "None"
 * Reset Method: "ck"
 * Upload Speed: "115200"
-* Port: 
+* Port: COMxx (Windows) or /dev/tty.wchusbserial1420 (Mac)
 
 ## Enter ESP8266 programming mode
 
